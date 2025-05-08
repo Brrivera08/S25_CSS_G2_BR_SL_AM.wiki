@@ -1,12 +1,13 @@
-# Overview
+# 🔐 Secure Access Control System Wiki
 
-## Objective
-To implement a secure, role-based access system for corporate environments using password and multifactor authentication.
+Welcome to the official wiki for the Secure Access Control System.
 
-## Main Features
-- User login with 2FA
-- Role-based dashboard access
-- Secure session handling
-- Timeout and logout
-
-[Back to Home](Home)
+## 📁 Main Sections
+- [Overview](Overview)
+- [Features](Features)
+- [Issue Tracker](Issues)
+- [Architecture](Architecture)
+- [Security Measures](Security)
+- [Compliance & Auditing](Compliance)
+- [User Access Reviews](User-Access-Review)
+- [Contributors](Contributors)
