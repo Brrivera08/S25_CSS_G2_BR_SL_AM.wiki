@@ -10,5 +10,4 @@ Welcome to the Secure Access Control System Wiki. This documentation provides co
 - [Security Measures](Security)
 - [Compliance & Auditing](Compliance)
 - [User Access Review Process](User-Access-Review)
-- [Issue Tracker](Issues)
 - [Contributors](Contributors)
