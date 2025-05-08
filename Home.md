@@ -1,13 +1,14 @@
-# 🔐 Secure Access Control System Wiki
+# 🔐 Secure Access Control System
 
-Welcome to the official wiki for the Secure Access Control System.
+Welcome to the Secure Access Control System Wiki. This documentation provides comprehensive information on the system's objectives, features, architecture, security measures, compliance standards, and more.
 
-## 📁 Main Sections
-- [Overview](Overview)
-- [Features](Features)
-- [Issue Tracker](Issues)
+## 📂 Contents
+
+- [Project Overview](Overview)
+- [System Features](Features)
 - [Architecture](Architecture)
 - [Security Measures](Security)
 - [Compliance & Auditing](Compliance)
-- [User Access Reviews](User-Access-Review)
+- [User Access Review Process](User-Access-Review)
+- [Issue Tracker](Issues)
 - [Contributors](Contributors)
